@@ -8,7 +8,7 @@ See a write-up at Demo Paper for [EDOC 2014](http://kswenson.workcast.org/2014/D
 
 See a demo on YouTube: [Letting Go of Control](https://www.youtube.com/watch?v=x-oAAjM6Wh0)
 
-#Sociocracy
+## Sociocracy
 
 A lot of work in 2015 has been done to provide capabilities to support [Sociocracy](https://en.wikipedia.org/wiki/Sociocracy), which is a well defined method to support decision making in groups, and way for groups to self-govern.  This method has informed the development of meeting support as well as discussion topics.
 
