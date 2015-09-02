@@ -1,9 +1,14 @@
-The purpose of this project is to demonstrate basic capabilities of ACM, as well as to provide a benchmark implementation of protocols for case interchange.
+#Purpose of Cognoscenti
+
+The purpose of this project is to demonstrate basic capabilities of Adaptive Case Management (ACM), as well as to provide a benchmark implementation of protocols for case interchange.
 
 You can retrieve a WAR file using the downloads link to the left, and then follow the instructions on How_To_Install.txt to install that into a TomCat server.
 
-See a write-up at Demo Paper for [EDOC 2014|http://kswenson.workcast.org/2014/Demo_Cognoscenti.pdf]
+See a write-up at Demo Paper for [EDOC 2014](http://kswenson.workcast.org/2014/Demo_Cognoscenti.pdf)
 
-See a demo on YouTube: [Letting Go of Control|https://www.youtube.com/watch?v=x-oAAjM6Wh0]
+See a demo on YouTube: [Letting Go of Control](https://www.youtube.com/watch?v=x-oAAjM6Wh0)
 
+#Sociocracy
+
+A lot of work in 2015 has been done to provide capabilities to support [Sociocracy](https://en.wikipedia.org/wiki/Sociocracy), which is a well defined method to support decision making in groups, and way for groups to self-govern.  This method has informed the development of meeting support as well as discussion topics.
 
