@@ -1,0 +1,28 @@
+Coding Updates
+
+# June 3, 2015
+
+*     Added a new TextAngular? WYSIWYG Editor for notes. This plays with Angular well, and should be acceptable for use in lots of fields which are markdown today. Added the associated fonts-awesome CSS and fonts support.
+*    Added Labels: ability to define them, and color them. These will be used for grouping and filtering documents, tasks, and notes. The goal is to eliminate Goal Priority and instead use a label to identify high priority goals, or to search and find all such goals.
+*    Updated the UI for personal settings in the project to be Angular. simplified and beautified.
+*    Updated the UI for permissions (roles support). Added ability to color a role just like the labels. (Roles will function as a label, except there are also a group of people associated.)
+*    Updated the UI for putting people into roles to use the autocomplete (typeahead) capability built into Angular.
+*    Consolidated Meeting functionality to make more available directly from the MeetingFull? page. It seems that this is a more logical place to "hang out" while viewing and running a meeting. This reduced the amount of navigation from this point. 
+
+# May 26, 2015
+
+*    Upgraded all the Meeting UI with angular and bootstrap support.
+*    Used bootstrap form entry styling on all the form fields. Makes a big box to type into. Styles the buttons using bootstrap styles. The MeetingList?, Meeting, AgendaItem?, CloneMeeting? all got this same treatment.
+*    The list of AgendaItems? now calculate the time that they should appear. They are numbered, and the numbering is maintained in the code. There is now a pull down menu for every row, offering options to move the row up and down, and to delete the row (send it to the backlog). Should be a big improvement in usability.
+*    Rewrote the page for sending email from the project. When adding "also to" addresses, it autocompletes from a list of people in the project. The attachments are added individually, and again there is an auto complete. Users and documents are removed with drop down menu for removal.
+*    Email Generator is a persistent object, so you can create this, and save it, come back to it later and send. Soon we will have scheduled send capability.
+*    Added Meeting support into Email Generator, so you can create an email for a meeting, and the meeting info (like the minutes) are automatically added into the email when it is sent.
+*    All meeting agenda items can have documents attaches during the planning phase, and during the running phase. The list of documents from all action items is consolidated to the meeting page. They are also included as links in the email messages about the meetings.
+*    Meeting minutes have actions items and attachments included, with links that allow you to go right to the document/goal.
+*    Rewrote the document list page to use Angular. Now has the instant filter capability ... type a few letters and all matching documents are found. Each document has a pull down menu with things that can be done to that document.
+*    Rewrote the User task lists to use Angular and also this filter feature. Check-boxes now select between whether you see completed tasks, active tasks, future tasks, or any combination of these.
+*    Rewrote the Sent Email page to show not only the email messages, but also the Email Generators that have been created. This is the page to find existing generators. 
+
+# May 15, 2015
+
+*    Agenda items can have associated documents. Type a few letters of the document, and autocomplete (typeahead) gives you the list of matching documents to choose from. 
