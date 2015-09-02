@@ -1,5 +1,14 @@
 Coding Updates
 
+# August 25, 2015
+
+* Completed the conversion to Angular of the entire UI.  (Not all the UI is Angular, but all of the ones with client side interaction are now AngularJS.  All the GWT and YUI code has been removed.)
+* Both comments and proposal are available on meetings.
+* Rearranged the navigation bar to make meetings a top level item.  There is only one task list, and check boxes allow display of completed or future goals.  
+* Reposition terms:  goals are called action items, notes are now topics, projects are going to be called workspaces (not done yet)
+
+
+
 # June 3, 2015
 
 *     Added a new TextAngular? WYSIWYG Editor for notes. This plays with Angular well, and should be acceptable for use in lots of fields which are markdown today. Added the associated fonts-awesome CSS and fonts support.
