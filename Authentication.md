@@ -36,3 +36,6 @@ Imagine that you are logging in as mary.jones@gmail.com for the first time.  You
 
 If you are a new user, go ahead and create a profile, and you are good to go.  If, however, you want to use the old profile, and just associate a new email address with it, you need to do things a little different.  Press "Cancel" and go back to the SSOFI login screen.  Logout and log in as your OLD email address.  Then use the ADD ID function, to return to the SSOFI provider.  This time log in using your new ID.  Once this is done, BOTH email addresses -- both IDs -- will belong to the same user profile.  Any resources assigned to either email addresses will automatically be associated with your profile.
 
+## Open ID?
+
+Originally Cognoscenti was set up to authenticate using Open ID protocol.  However, OpenID resources are no longer available and has been largely replaced by OAuth2.  It is a goal to move Cognoscenti to using OAuth2 for authentication.  Until that development work is done, Cognoscenti requires a SSOFI provider.  Recent work has extended the protocol between Cog and SSOFI using a proprietary extension, so it is no longer strictly OpenID in all cases.  Moving, some day, to OAuth2 might make the SSOFI server obslete.
