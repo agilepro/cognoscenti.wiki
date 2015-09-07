@@ -3,10 +3,10 @@
 * Added a status to meeting agenda items so that they can be marked as being in good shape (green), caution (yellow), and warning something is wrong (red).
 * Added a meeting type to MeetingRecord.  Circle is the earlier meeting, and operational meeting is the new type that uses a status on the agenda items
 * Redesigned the bootstrap for new installs.  Recent additions had made this less than automatic.  
-** Default data folder C:\CognoscentiData\ is used if no setting made
-** The data folder and all subfolders for this are created automatically if they do not exist.  There is little risk in creating folders.
-** Better handling and defaulting of the key data folders internally.
-** SSOFI initialization comes completed from the confix.txt parameters.  No need for a ssofi.config
+* Default data folder C:\CognoscentiData\ is used if no setting made
+* The data folder and all subfolders for this are created automatically if they do not exist.  There is little risk in creating folders.
+* Better handling and defaulting of the key data folders internally.
+* SSOFI initialization comes completed from the confix.txt parameters.  No need for a ssofi.config
 * Removed a lot of code that is used only for the OLD repository style (the oldattach olddata folders)  Lots of elimination of technical debt.
 * Added code to migrate the two remaining files that might be hanging around in the old repository style.
 
