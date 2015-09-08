@@ -1,5 +1,7 @@
 # Getting Ready to Check in
 
+# September 8, 2015
+
 * Added a status to meeting agenda items so that they can be marked as being in good shape (green), caution (yellow), and warning something is wrong (red).
 * Added a meeting type to MeetingRecord.  Circle is the earlier meeting, and operational meeting is the new type that uses a status on the agenda items
 * Redesigned the bootstrap for new installs.  Recent additions had made this less than automatic.  
