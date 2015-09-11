@@ -1,5 +1,11 @@
 # Getting Ready to Check in
 
+# September 11, 2015
+
+* Automatic login implemented using lightweight OAuth protocol.  Page loaded from server when not logged in will quickly poll the identity server, and if logged in there, will automatically log you into the server using that identity.  Should make it really easy to use multiple servers with hyper links between them.
+* Real logout: clicking logout will also log you out of the identity server.  Thought about this a long time, because you may be using the identity server for many application.  Why should logging out of one application log you out of the identity server that effects all applications?  Simple reason: when you do log out, you probably really do want to change identity.  It was always a pain in the past figuring out how to get to the identity server in order to log out of it, and log in as someone else.  Decided in the end that people will never log out of application -- just close the browser -- but when they do log out, they want to change identities.  In any case, if you didn't want to change identities, just log in again.  It should be a rare situations that this is a problem, and being able to easily log out of the identity server is a huge benefit.
+
+
 # September 8, 2015
 
 * Added a status to meeting agenda items so that they can be marked as being in good shape (green), caution (yellow), and warning something is wrong (red).
