@@ -1,5 +1,12 @@
 # Getting Ready to Check in
 
+# September 19, 2015
+
+* Completed the implementation of scheduled email send: UI for setting the schedule time.
+* Enhanced background processing now asks each page for the next background event it needs to do.  Then it finds all the pages that are overdue, and performs the background action until the page is no longer over due.
+* Meeting reminders email implemented using this.
+* Eliminated two other background TimeEvent classes that are no longer needed now that a generalize background processing mechanism is working.
+
 # September 11, 2015
 
 * Automatic login implemented using SSOFI Lightweight Auth Protocol (SLAP).  Page loaded from server when not logged in will quickly poll the identity server, and if logged in there, will automatically log you into the server using that identity.  Should make it really easy to use multiple servers with hyper links between them.
