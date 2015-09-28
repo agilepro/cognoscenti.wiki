@@ -1,4 +1,11 @@
-# Getting Ready to Check in
+# September 28, 2015
+* Terminology change propagated through code:  project to workspace, goal to action item, note to topic. 
+* Workspace has an attribute to a "parent" workspace 
+* Filled in workspace landing page: new SVG diagram showing relationship to parent, and all the children as well.  Shows a summary of current information about the workspace.  Made all the generic links to projects point to this display (instead of list topics).
+* Enhanced operational meeting to allow editing of action item due date and status with a moded dialog.  Action item status displayed, and action items are in order of due date
+* experimented with sorting comments in reverse chrono order.
+* Generate minutes expanded to include a lot more detail of the meeting, including a link back to the meeting itself.
+* email is sent for every comment or topic created, leveraging the new background processing mechanisms.
 
 # September 19, 2015
 
