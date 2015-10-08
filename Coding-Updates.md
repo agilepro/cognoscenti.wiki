@@ -1,3 +1,11 @@
+# Oct 8, 2015
+* Address authentications issues in IE and other browsers.  Login is mostly automatic.  This coordinated with changes in the SSOFI Identity Provider which is publicly available.
+* Action item display more consistent across various views.  
+* Action item prospects now displayed as three circles (green, yellow, red) which are clickable to change prospect status.
+* Project landing page circle graphics are clickable/navigatable
+* Action items have labels, and filtering works
+* See presentation/tutorial on [finding documents including the "folder" mode](http://www.slideshare.net/kswenson/finding-documents-in-cognoscenti)
+
 # September 28, 2015
 * Terminology change propagated through code:  project to workspace, goal to action item, note to topic. 
 * Workspace has an attribute to a "parent" workspace 
