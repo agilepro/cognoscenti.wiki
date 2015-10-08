@@ -5,6 +5,7 @@
 * Project landing page circle graphics are clickable/navigatable
 * Action items have labels, and filtering works
 * See presentation/tutorial on [finding documents including the "folder" mode](http://www.slideshare.net/kswenson/finding-documents-in-cognoscenti)
+* Simplified how labels are made (fewer clicks needed)
 
 # September 28, 2015
 * Terminology change propagated through code:  project to workspace, goal to action item, note to topic. 
