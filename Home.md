@@ -10,12 +10,12 @@ See a demo on YouTube: [Letting Go of Control](https://www.youtube.com/watch?v=x
 
 # Downloads
 
-The current release was built on Sept 14, 2015, you can download from the following URL:
+The current release was built on Oct 8, 2015, you can download from the following URL:
 
+* [cog_2015_10_08.zip](http://kswenson.workcast.org/cog/cog_2015_10_08.zip)
 * [cog_2015_09_14.zip](http://kswenson.workcast.org/cog/cog_2015_09_14.zip)
 
 This is compiled with JDK 1.6 so it should work on a wide variety of platforms/versions.
-
 
 
 # Sociocracy
