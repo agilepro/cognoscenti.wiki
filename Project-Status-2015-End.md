@@ -16,7 +16,7 @@ Cognoscenti (a.k.a. Weaver) is a collaborative environment designed to help team
 
 * **Discussion topics**: users create topics, create comments, create and respond to proposals.  Comments can be linked to other comments (reply) and proposals can be linked to related proposals.  Proposal can be used to create a a decision.  Discussion topics can be tagged.  Access control allows them to public or private.  Name, timestamp, and history of changes.  List of relevant attachments.
 
-* **Meetings**: Workspaces have a list of meetings. Meetings can be cloned, meeting can be planned, run, and completed.  Meeting associated with a role and have a scheduled start time and duration.  Each meeting has a list of agenda items, each with a duration.  Resort the agenda order.  Calculates schedule for meeting from agenda item durations.  Assignee to agenda item.   Comments and proposals on each agenda item, responses to the proposals, and can create a decision from that.  Meetings generate minutes reports, which are linked to the meeting and can be emailed around.  Agenda item backlog is a place to move agenda items to and from.
+* **Meetings**: Workspaces have a list of meetings. Meetings can be cloned, meeting can be planned, run, and completed.  Meeting associated with a role and have a scheduled start time and duration.  Each meeting has a list of agenda items, each with a duration.  Resort the agenda order.  Calculates schedule for meeting from agenda item durations.  Assignee to agenda item.   Comments and proposals on each agenda item, responses to the proposals, and can create a decision from that.  Meetings generate minutes reports, which are linked to the meeting and can be emailed around.  Agenda item backlog is a place to move agenda items to and from.  Agenda items can have attached documents and action items.  There are easy mechanisms to create an action item while running the meeting.
 
 * **Action Items**: Represents an assignment of something to do to a particular user(s).  The thing to be done is described by a synopsis and description.  Can be assigned to multiple people.  Tracks due date, start date (captured automatically), end date (captured automatically).  Controlled by state: future, offered, accepted, waiting, completed, skipped.  All active action items from any workspace appear on personal workitem list.  Daily email of all active workitems sent to user.  Status (red, yellow, green),  Text status.  List of accomplishments to date include who did it, and timestamp.  Shwos a history of all changes to the action item.
 
@@ -36,6 +36,21 @@ Cognoscenti (a.k.a. Weaver) is a collaborative environment designed to help team
 
 The second big set of changes were motivated by the activity to create a special version (a.k.a. Weaver) which is to support self-managed teams using a technique known as Sociocracy.  This brought the meetings, the agenda items, the decisions.  Comments and proposals are available on meeting agenda items and discussion topics, and are linked together.  Proposals and proposal responses were tuned to the needs of Sociocratic decision making.
 
+The meeting support was adopted by several teams and used to run weekly meetings regularly.  The ability to include action items with status directly in agenda items of meetings, means it is quick and easy to review the status of efforts.  Note taking and generation of minutes makes it easier to keep a permanent record of what has happened over the period of time.
 
+# Directions
+
+Self-managed teams seems like a viable direction for use of Cog (a.k.a. Weaver).  There are project management systems, and personal management systems, but few systems that support meetings and the kinds of things that are needed to run a self-managed team.
+
+# Gaps and Shortcomings
+
+We have discussed many possible capabilities which have not yet been achieved, and here is a list of the known items that are planned to be addressed (soon).
+
+* Cog was switched to a new in-place rich text editor, but that editor has serious shortcomings.  Pasting of rich text rarely works correctly.  Occasionally making indented lists does not work.  After much consideration it seems clear that another editor should be brought in to replace that.  (It seems likely that the newest version of the Tiny-MCE editor will be the preferred choice.) 
+* Editing of text is still page based, and it is possible to lose edits by navigating away from the page.  Protections need to be put into place to prevent outright losing of text, either warning against navigations, or saving the temporary text some place.  Furthermore, some sort of auto-save should be implemented to prevent users from editing for long periods of time without saving, and subsequently be in danger of losing large amounts of work. 
+* Meeting agenda items and discussion topic have a lot of overlap, and should be able to be connected.  The pattern of making a discussion topic, and then wanting to include it as an agenda item at a meeting seems natural.
+* While the assignee of an action item is clear, the requester is not displayed or settable.  People want to be able to sign up to be informed about action item completion.
+* Action items should have associated documents and discussion topics that the assignee would get automatic access to.
+* Discussion topics have associated documents, but should also have associated action items.
 
 
