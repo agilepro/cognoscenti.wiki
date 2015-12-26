@@ -1,3 +1,26 @@
+# December
+
+* Using pop-up moded dialog boxes to make responses to proposals and other places where the in-line editing was not working well.
+* Re-implemented the document picker as a two-column moded dialog:  all documents available on the left, and selected documents on the right.  Move document to the right to "attach" it to the object.  Advantage is that this lists all the documents without having to type anything (as the type-ahead required).  New document picker used in meeting agenda items, discussion topics, & email message attachments.
+* Meetings has a way to indicate whether you plan to attend, and a place to put attendees.
+* Proposals have an "empty" response for you automatically when you have not responded.  Makes it more obvious that it is a proposal requiring a response.  And there is a button to make it easier to make a response.
+* Comments and proposals have a drop down menu for all operations.
+
+
+# November 2015
+
+* New **Decision** objects!  A decision is a new kind of object and it has a page listing all the decisions.  Hooks are made to create a decision from a proposal, and to link the decision back to the proposal, and from proposal to the decision.
+* Meetings can be associated with a role other than Members.  Notification sent to members of that role.
+* Role management made to be a single page, with Angular components displaying the selected role and updating back to the server.
+* Role show users as icons in the main list so you can at a glance by icon see who is in which roles.  Icons are circular now.
+* Complete rewrite of the email sending system.  Email messages (to send, and already sent) are kept in a separate JSON format file in the project folder.  Background thread that sends email never touches the regular project page.  A problem with a very slow SMTP server was blocking user requests, and this will never happen.  Foreground user action action, and timer events, only generate the email into the new email file.  Sending of the email is always separate thread, separate file, never blocking foreground.
+* Putting email in a separate file cut the size of the regular file in half.
+* Found and fixed four or five concurrency problems.  The thread locking was being unlocked on some loops when the calling routine was still holding data.  Implemented a test to assert that locks are not held going into routines that are going to unlock.
+* Implemented a new ScheduledNotofocation class for all forms of timed notifications: auto notification of new comments, auto notification of new topics, auto notification of responses to proposals, activities now auto send notification to new assignees.  The new mechanism makes it easy to implement new kinds of timed notifications.
+* Replaced all use of java.util.Vector with java.util.ArrayList.
+* Replaced all most use of String[] with List<String>
+
+
 # Oct 8, 2015
 * Address authentications issues in IE and other browsers.  Login is mostly automatic.  This coordinated with changes in the SSOFI Identity Provider which is publicly available.
 * Action item display more consistent across various views.  
