@@ -2,7 +2,7 @@
 
 * Using pop-up moded dialog boxes to make responses to proposals and other places where the in-line editing was not working well.
 * Re-implemented the document picker as a two-column moded dialog:  all documents available on the left, and selected documents on the right.  Move document to the right to "attach" it to the object.  Advantage is that this lists all the documents without having to type anything (as the type-ahead required).  New document picker used in meeting agenda items, discussion topics, & email message attachments.
-* Meetings has a way to indicate whether you plan to attend, and a place to put attendees.
+* Meetings have a way to indicate whether you plan to attend, and a place to put attendees.
 * Proposals have an "empty" response for you automatically when you have not responded.  Makes it more obvious that it is a proposal requiring a response.  And there is a button to make it easier to make a response.
 * Comments and proposals have a drop down menu for all operations.
 
@@ -17,8 +17,8 @@
 * Putting email in a separate file cut the size of the regular file in half.
 * Found and fixed four or five concurrency problems.  The thread locking was being unlocked on some loops when the calling routine was still holding data.  Implemented a test to assert that locks are not held going into routines that are going to unlock.
 * Implemented a new ScheduledNotofocation class for all forms of timed notifications: auto notification of new comments, auto notification of new topics, auto notification of responses to proposals, activities now auto send notification to new assignees.  The new mechanism makes it easy to implement new kinds of timed notifications.
-* Replaced all use of java.util.Vector with java.util.ArrayList.
-* Replaced all most use of String[] with List<String>
+* Replaced all use of `java.util.Vector` with `java.util.ArrayList`.
+* Replaced all most use of `String[]` with `List<String>`
 
 
 # Oct 8, 2015
