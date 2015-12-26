@@ -14,15 +14,15 @@ Cognoscenti (a.k.a. Weaver) is a collaborative environment designed to help team
 
 * **Document attachments**: upload and download documents of any size.  Versions are kept of each update.  Tagging, access control, association with role, description, anonymous protected download, versioning, easy to email link to a role or a list of individuals.  A document in Cog can be linked to a document at a remote repository, and can be synchronized with that, as a way to make access controlled documents available to team members who would not otherwise have access to them.
 
-* **Discussion topics**: users create topics, create comments, create and respond to proposals.  Proposal can become a decision.  Discussion topics can be tagged.  Access control allows them to public or private.  Name, timestamp, and history of changes.  List of relevant attachments.
+* **Discussion topics**: users create topics, create comments, create and respond to proposals.  Comments can be linked to other comments (reply) and proposals can be linked to related proposals.  Proposal can be used to create a a decision.  Discussion topics can be tagged.  Access control allows them to public or private.  Name, timestamp, and history of changes.  List of relevant attachments.
 
 * **Meetings**: Workspaces have a list of meetings. Meetings can be cloned, meeting can be planned, run, and completed.  Meeting associated with a role and have a scheduled start time and duration.  Each meeting has a list of agenda items, each with a duration.  Resort the agenda order.  Calculates schedule for meeting from agenda item durations.  Assignee to agenda item.   Comments and proposals on each agenda item, responses to the proposals, and can create a decision from that.  Meetings generate minutes reports, which are linked to the meeting and can be emailed around.  Agenda item backlog is a place to move agenda items to and from.
 
-* **Action Items**: synopsis and description.  Assigned to multiple people.  due date, start date (captured automatically), end date (captured automatically).  State: future, offered, accepted, waiting, completed, skipped.  All active action items from any workspace appear on personal workitem list.  Daily email of all active workitems sent to user.  Status (red, yellow, green),  Text status.  List of accomplishments to date include who did it, and timestamp.  History of all changes to the action item.
+* **Action Items**: Represents an assignment of something to do to a particular user(s).  The thing to be done is described by a synopsis and description.  Can be assigned to multiple people.  Tracks due date, start date (captured automatically), end date (captured automatically).  Controlled by state: future, offered, accepted, waiting, completed, skipped.  All active action items from any workspace appear on personal workitem list.  Daily email of all active workitems sent to user.  Status (red, yellow, green),  Text status.  List of accomplishments to date include who did it, and timestamp.  Shwos a history of all changes to the action item.
 
 * **Decisions**: a searchable list of all decisions, who and when created.  Usually these are created from proposals on discussion topic or agenda items which have been accepted by users and they are linked to the proposal they came from.
 
-* **Sites**: collections of workspaces that are "owned" by one account.  This while a workspace is all about access control to information, the site is about billing
+* **Sites**: collections of workspaces that are "owned" by one account.  This while a workspace is all about access control to information, the site is about managing the costs of the collaboration.
 
 * **Federation capability**: ability to synchronize a workspace from one site to another:  documents, discussion topics and copied.  Action items are copied in a special way: a remote action item link.  No privileged access: replicates only the view that the specified user can see. One way synchronization option. 
 
@@ -32,7 +32,9 @@ Cognoscenti (a.k.a. Weaver) is a collaborative environment designed to help team
 
 # Changes this Year
 
-2015 brought a completely redesigned user interface based on Angular
+2015 brought a completely redesigned user interface based on Bootstrap and AngularJS.  Bootstrap gave the user interface a face-lift including controls that glow blue when in focus, as well as pull down menus to allow more control without cluttering the space.  The AngularJS allows for a more direct interaction with the data.  Lists of data are better reflected into tables.  Filtering of records is offered for almost all of the lists to provide quick finding of what you are looking for.  An entire JSON API was put into place to support the asynchronous fetching and updating of project information.  
+
+The second big set of changes were motivated by the activity to create a special version (a.k.a. Weaver) which is to support self-managed teams using a technique known as Sociocracy.  This brought the meetings, the agenda items, the decisions.  Comments and proposals are available on meeting agenda items and discussion topics, and are linked together.  Proposals and proposal responses were tuned to the needs of Sociocratic decision making.
 
 
 
