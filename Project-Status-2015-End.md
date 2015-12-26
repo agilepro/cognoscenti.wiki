@@ -55,6 +55,7 @@ We have discussed many possible capabilities which have not yet been achieved, a
 * We have talked about more timers on things.  Due dates arrive, but there is little warning leading up to that, and no real penalty for crossing that.  Proposals need responses and there should be time spans for that.  Agenda items have time, and there should be better mechanisms to keep people on time.  Preparation for meetings should have time periods and warnings as well.  
 * The text editor should be expanded to allow referencing users, documents, topics, etc easily while typing.
 * Connections to repositories have diminished with the implementation of the new UI.  Accessing a document repository, browsing, attaching, and synchronizing in both directions is a very useful capability which should be brought back.
+* Action Items could be rearranged with drag and drop in the old UI, but that also was lost in the transition to the new one.  This needs to be re-implemented to allow people to use the order of the activities as priority indicators.
 
 
 
