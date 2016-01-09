@@ -1,6 +1,6 @@
-# Do you need to help organize a group of people?
+### Do you need to help organize a group of people?
 
-This is how you get started.  You probably already have a group of people who want to accomplish something. You might have already been meeting, a discovered that it is a challenge to keep everything straight.  Or you might be planning to get a group together and do great things.  Either way, the first step is to set up a **_Site_**.
+You probably already have a group of people who want to accomplish something. You might have already been meeting, a discovered that it is a challenge to keep everything straight.  Or you might be planning to get a group together and do great things.  If you don't already have one to use, then the first step is to set up a **_Site_**.
 
 # What is a Site?
 
@@ -19,9 +19,20 @@ If you are running a committee in an organization that already has a site, you p
 * Find the menu option "Settings > Sites"
 * Choose the option on that page for "Request Site"
 * Choose a Name of the site, this can be changed later
-* Choose a 6 to 8 letter ID for the site, this can NOT be changed later
-* Explain what you want the site for.
+* Choose a 6 to 8 letter ID for the site, this can NOT be changed later, and it has to be unique, so you might be told if it is already taken.
+* Explain shy you want the site.  The administrator will use this to decide whether to give you the site or not.
 * Submit
 
-This will send a message to the administrator of the server.  The administrator approves your request.  Depending upon who is running the server, this response may be quick or it may take a long time.  Once approved, you will have site, and you can create workspaces.  
+This will send a message to the administrator of the server.  The administrator approves your request.  Depending upon who is running the server, this response may be quick or it may take a long time.  Once approved, you will have site, you will be the owner of that site, and you can create workspaces.
+
+#Creating a Workspace
+
+Once the site is created, you can access the site a couple of ways:
+
+* Go to your personal settings.  The menu option "Settings > Sites" will display a list of your sites.  Click on one of the sites in the list.
+* At the top of an existing workspace is a link to the site.
+
+Once you are displaying the site, there is a tab for workspaces, and an option on that tab is "Create Workspace".  Only people with the permission to create workspaces can do so.  If you are the owner of the site, you have the permission to create, freeze, and delete workspaces.  As owner, you can add others to the "Owners" role, and also to the "Executives" role.  Anyone in the owners or executives roles can create workspaces.
+
+When you create the workspace, you will be automatically placed into the "Admin" role for that workspace.  The most important thing to do is to add other people to the Members role so they have access to the workspace.
 
