@@ -1,14 +1,14 @@
 # January 2016
 
-* Fixed a couple of rough edges of getting others signed up with user accounts.
-** You still add users to the 'Members' role by using their email address.
-** There is a new menu option to send an invitation email.  It appears on the pull-down from their email address in the list of addresses.
-** That brings up a dialog with a suitable message in it letting them know about the project, but you can edit this message to personalize it and let them know why they are getting the invite.
-** This is handed to the identity server, which sends the invite, and include the special key they will need to verify their email address.  That means with a single email they click a link and are fully verified as owning that email.
-** They will be presented with the screen to set their name and password immediately.  There is no shortcut, they have to set a password, but this is literally the first thing they see.
-** After setting the password, they are immediately redirected to the home page for the project and they are fully configured.  Their profile is automatically created.
+Fixed a couple of rough edges of getting others signed up with user accounts.
+* You still add users to the 'Members' role by using their email address.
+* There is a new menu option to send an invitation email.  It appears on the pull-down from their email address in the list of addresses.
+* That brings up a dialog with a suitable message in it letting them know about the project, but you can edit this message to personalize it and let them know why they are getting the invite.
+* This is handed to the identity server, which sends the invite, and include the special key they will need to verify their email address.  That means with a single email they click a link and are fully verified as owning that email.
+* They will be presented with the screen to set their name and password immediately.  There is no shortcut, they have to set a password, but this is literally the first thing they see.
+* After setting the password, they are immediately redirected to the home page for the project and they are fully configured.  Their profile is automatically created.
 
-
+Linking Meetings and Discussion Topics
 * A meeting agenda item (AI) can be associated with a discussion topic (DT). They share all the same comments / proposals / questions.  The meeting shows (on the AI) only the items from a week earlier to a week later than the meeting, the DT shows all of them.
 * When looking at a DT, the meetings that are associated appear as new elements inside the list of comments.  So comments that happened before and after the meeting will appear before and after the meeting token in the thread.  You can not edit these entries in the list -- they are display only, and you can use them to navigate to the meeting.
 * There is a new kind of comment called "Minutes".  You can created these only in the meeting view, but they can be seen in both meetings and in DT.  The idea is that as you run the meeting, for each AI you create a Minutes entry.  They act just like comments, except when the minutes are created, they will be included in the minutes.
