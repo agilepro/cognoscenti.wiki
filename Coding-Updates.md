@@ -8,9 +8,9 @@ Fixed a couple of rough edges of getting others signed up with user accounts.
 * They will be presented with the screen to set their name and password immediately.  There is no shortcut, they have to set a password, but this is literally the first thing they see.
 * After setting the password, they are immediately redirected to the home page for the project and they are fully configured.  Their profile is automatically created.
 
-Expanded Commenting / Discussion Topic Thread
 
 Expanded from 2 to 5 kinds of "comments" that you can create/use in a discussion thread:
+
 * Comment type, not new but now has draft mode to make it easier to save partially completed comments, and prevent email from going until you complete the comment.
 * Proposal type - not new, but now has a draft, open, and closed mode.  Closed mode prevents changed to responses, and offers a space to record an "outcome"
 * Question type - like a proposal in that people can created responses, but the responses are free form and without voting.  Also has an outcome
