@@ -12,7 +12,9 @@ Linking Meetings and Discussion Topics
 * A meeting agenda item (AI) can be associated with a discussion topic (DT). They share all the same comments / proposals / questions.  The meeting shows (on the AI) only the items from a week earlier to a week later than the meeting, the DT shows all of them.
 * When looking at a DT, the meetings that are associated appear as new elements inside the list of comments.  So comments that happened before and after the meeting will appear before and after the meeting token in the thread.  You can not edit these entries in the list -- they are display only, and you can use them to navigate to the meeting.
 * There is a new kind of comment called "Minutes".  You can created these only in the meeting view, but they can be seen in both meetings and in DT.  The idea is that as you run the meeting, for each AI you create a Minutes entry.  They act just like comments, except when the minutes are created, they will be included in the minutes.
-
+* All comment types have a 'draft' mode which only the creator can see.  Later it is 'posted' to allow other to see, and to send the email message.  
+* New kind of comment called a Question which is like a proposal, but you don't have to consent or object.   
+* Questions and proposals have a "outcome" field.  They can be "closed" (which prevents further update of the responses) and at that time the originator is prompted to enter an outcome which is a summary of the entire thing. 
 
 # December 2015
 
