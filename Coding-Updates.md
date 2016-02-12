@@ -1,3 +1,10 @@
+# February 2016
+
+* Switched the editor to TinyMCE which handles post of formatted text far better than the other.  The UI is a little less bootstrap-ish, but the new editor work well. Had to disable the automatic refresh in meetings because for some unknown reason this causes problem interacting between Angular and TinyMCE.
+* Attach action item to topic or agenda now has an integrated way to create new action items in the same pop up moded dialog box and so the capability is consistent between topics and agenda items.
+* New feature to make agenda items looks like spacers, for coffee breaks, lunch and dinner breaks.
+* Main meeting agenda view allows moving items up and down in agenda.  Agenda item status indicator positioned to the far right.
+
 # January 2016
 
 Fixed a couple of rough edges of getting others signed up with user accounts.
