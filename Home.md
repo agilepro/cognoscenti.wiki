@@ -10,8 +10,9 @@ See a demo on YouTube: [Letting Go of Control](https://www.youtube.com/watch?v=x
 
 # Downloads
 
-The current release was built on Oct 8, 2015, you can download from the following URL:
+The current release was built on Apr 03, 2016, you can download it (and older releases) from the following URL:
 
+* [cog_2016_04_03.zip](http://kswenson.workcast.org/cog/cog_2016_04_03.zip)
 * [cog_2015_10_08.zip](http://kswenson.workcast.org/cog/cog_2015_10_08.zip)
 * [cog_2015_09_14.zip](http://kswenson.workcast.org/cog/cog_2015_09_14.zip)
 
