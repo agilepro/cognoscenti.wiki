@@ -1,3 +1,12 @@
+# June 2016
+
+* Email is now done from a template to allow for more effective styling of the email.  
+
+# May 2016
+
+* Revamped the UI finally to have the real menus for the Weaver Style.   Got rid of the blue glow background, and went with a simple bar at the time.  Main base has workspaces and sites, and workspaces shows the most recent workspaces you have visited.  Search space is also in that main bar.   Added a breadcrumbs below the main bar.   Workspace pages have a row of tabs at the top to guide you to the main parts of a workspace that you are on.  
+
+
 # February 2016
 
 * Switched the editor to TinyMCE which handles post of formatted text far better than the other.  The UI is a little less bootstrap-ish, but the new editor work well. Had to disable the automatic refresh in meetings because for some unknown reason this causes problem interacting between Angular and TinyMCE.
