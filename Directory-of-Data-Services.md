@@ -1,6 +1,6 @@
 Handy list of data services in Weaver
 
-"T" list operations start with /t/{site}/{workspace}/
+!!"T" list operations start with /t/{site}/{workspace}/
 
 * fetchGoal.json?gid={id}
 * getGoalHistory.json?gid={id}
@@ -19,7 +19,7 @@ Handy list of data services in Weaver
 * updateDecision.json?did={id}
 * docsUpdate.json?did={id}
 
-"API" list operations start with /api/{site}/{workspace}/
+!!"API" list operations start with /api/{site}/{workspace}/
 
 * summary.json?lic=
 
