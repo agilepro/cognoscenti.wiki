@@ -24,13 +24,14 @@ Handy list of data services in Weaver
 * noteHtmlUpdate.json?nid={topic}
 * personalUpdate.json
 * RemoteProfileUpdate.json?act={operation}&address={universalid}
-* removeMe.json?p={workspaceid}&role={rolename}
 * replaceUsers.json
 * roleRequestResolution.json?{magicnumber}
 * rolePlayerUpdate.json
 * roleUpdate.json?op={operation}
 * searchNotes.json
 * topicList.json
+* topicSubscribe.json
+* topicUnsubscribe.json
 * updateDecision.json?did={id}
 * updateGoal.json?gid={id}
 * updateMicroProfile.json
@@ -46,4 +47,12 @@ Handy list of data services in Weaver
 
 * summary.json?lic={validlicense}
 
+# "APU" list operations start with /api/{userkey}/
 
+* user.json?lic={validlicense}
+
+
+#works anywhere?
+
+
+* removeMe.json?p={workspaceid}&role={rolename}
