@@ -12,6 +12,14 @@
 * instruction text everywhere is green now, because people felt the light blue looked too much disabled.  
 * Action item: There is a clear box around the status area to make it more inviting to click on.  Blue highlight appears on rows that are clickable.  New option menu to get you back to the list of activity.  Status list view is now the default view for list of action items.
 
+# July 2017
+
+* Eliminated document public/member only distinction.  All documents are member only now.  If you want to make a document public use a Share Port
+* Tons of small changes in response to the usability testing.  Improved tool tips.  Better guidance.  Elimination of arbitrary differences that are confusing.
+
+# May 2017
+
+* Introduced Share Ports to give others controlled access to documents without forcing them to log in.  This is a better paradigm easier to understand and easier to control than the "public" setting on documents.  
 
 # April 2017
 
