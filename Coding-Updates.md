@@ -1,4 +1,49 @@
+# August 2017
+
+* Redesigned ALL pop up dialogs to have tabs at the top.  Many have only a single tab, and that is the title of the dialog box.  But dialogs that have two or three panels have a tab for each.  MUST more visually clear what is going on, and the light purple fits well with overall color theme.
+* Each person can designate their own timezone.  Addressed the problem saving profile settings
+* All dates and times in email are put into the message in the timezone of the person being addressed.
+* Email subjects can contain template variables.  This allows dates in the subject to be in the timezone of the person being addressed
+* Timezone ID (e.g. America/Los_Angeles) can be displayed to indicate timezone, instead of GMT-0700 format
+* Meetings have a timezone display that lists the time in each of the timezones.  Seven common timezones are included by default, but this is extended by the timezone selection of the individual members.
+
+
+# April 2017
+
+* Meetings have a draft mode. Always started in draft. Email about the meeting is never sent until switched to planning mode.
+* When creating a meeting, you have access to and can set the notification time (minutes before meeting start time)
+* All comment types (comment, round, proposal, minutes) have the ability to suppress email for that comment. Nobody will get email when that email sending is switched to suppress.
+* The pop up dialog now has two panels, one for writing, and the other for all the rest of the junk like suppressing email, and comment type. Some significant UI improvements in how attachments are displayed.
+* Fixed some autosave bugs that were not saving when you change things other than the text of a comment.
+* All comment types can be used to create a decision at any time. (Not just proposals)
+* All kinds of comments can be deleted.
+* You can access copies of all the email that was sent to you. Go to the "Workspace Personal" page and new button in top right corner takes you to email filtered by your address. You can then see the email by clicking on a row. You can change the filter and see all email. Just for that workspace. You can also access this from the admin page.
+* Hyperlinks are underlined everywhere to make it obvious they are hyperlinks
+* I finally found the right combination of HTML positioning incantations to make the options button stay in the upper right corner properly.
+* In some cases email messages would have links in the body that were not full links, and would not work from email. That is fixed.
+* Added tool tip messages to several dozen places in the UI.
+* Timezone indicators appear in a few more places
+
+# February 2017
+
+* New global list of all sites for administrator
+* Ability for administrator to add themself to the owners for a give site, so that the site can be administered.
+
 # November 2016
+
+* New Date-Time-Picker. You select the day, that then displays all the hours of the day. You pick an hour, and that shows 0:00, 0:15, 0:30, and 0:45. There is no more pull-down list for the hour and minutes. You can see this currently in the "Clone a Meeting" page and in the "Meeting Settings" box. I hope to move this to be used everywhere you select a date, such as deadlines. 
+
+* Most significant change is in the Roles page.
+** The list of users is "cleaned up" and duplicate entries removed. The duplicates were causing all the problems that John was having adding people to the Weaver Training workspace. You should have no problem.
+** Role edit is a pop-up which takes the entire width, so it does not squish the buttons down off the screen
+** Role details are listed on the main list, which is also full width.
+** Click on the icons to visit the profile and invite. This feels a lot better to me because you don't have to "edit" the role just to invite them.
+* Comments have an "also notify" where you can enter a list of people who will receive email notifications regardless of whether they are subscribed to the topic or not. This WILL subscribe them to the topic. Forrist was asking how to do this, so now you have a way. I would like eventually to make this happen by typing @username in the editor, but that is a lot more work.
+* Appearance: the boxes around entry fields disappeared with the 'material' look. I have undone a couple of the 'material' changes so that boxes around entry fields are recovered, and they glow blue when focus is set. These are "bootstrap" standards which I think are quite well designed. This helps ALL entry boxes across the product.
+* Session won't time out any more. There is a 'keep-alive' ping which will keep your session alive as long as the page is open. This should eliminate a whole host of problems. Last meeting Forrist ran into a bunch of problems which I traced back to being logged out at the wrong time, causing very confusing error messages.
+* Spell checker is working. There was an option that had to be turned on.
+* Site user management. Improved the ability for site administrators to search and correct user settings. You can get a list of all the user email addresses in the site, along with what workspaces they are in. I sent out a link to a video explaining how to use this today.
+* Action item editor clean up.
 
 
 
