@@ -1,3 +1,50 @@
+# November 2016
+
+
+
+# October 2016
+* Ability to Mute Email - yes, we have been talking about this a long time. Currently all members get an email when a topic is created. There is now a new option on the 'personal' page of a workspace that allows you to Mute Email notifications. Ifyou check this box, you will NOT receive email about new topic being created in that workspace.
+* Comment Subscriptions - Most of the email today comes from comments (including rounds and proposals) Discussion topics now have subscribers. The creator of the topic is the first subscriber. If anyone created a comment, or update the topic in any way, they will be added to the subscribers list. Email for comments will ONLY go to the subscribers. You can manually subscribe and unsubscribe.
+
+* New Colors and Styles in the UI - This represents a large effort by Sven to update the colors and to move to the "Material" style which Google is trending now.  The navigation bar is now on the left. The breadcrumbs is significantly nicer, adn the titles of the page are a larger font below the breadcrumbs, not following it. Many of the panels has a three-d look with a small shadow around them.
+ 
+* Minutes generated from a meeting will now include all comments, all proposals, and all rounds, including the responses. Before you ONLY got the minutes (on the theory that random comments would be unwanted). Instead, from what I have seen isthat rounds and proposal definitely should be part of the minutes, and people use comments when they should use minutes, and usually the comments are desired to be in the minutes. So -- you still can edit and take them out if you don't want them.
+* Email for rounds and proposals is improved slightly. The final concluding email will include everyone's responses directly in the email.
+* I may finally have fixed the problem where URL links fail in email sometimes.
+* Cloning a meeting allows you to set the description of hte new meeting at the time you clone, as well as the time delay for sending the reminder.
+* Meetings can have "breaks" which are scheduled time that is not an agenda item.
+* Sven has fixed the invisible button problem. Now buttons (almost all cases -- if you see any more invisible buttons let Sven know) appear in a nicely styled 3-D purple.
+* Take a look at the new meeting list reformatted look much better, as well as a the meeting clone page
+* Performance: I finally re-designed the way that users are sourced. Before: every page would download a list of users in the server, which for the current production server is about 1000+ users which added around 230K to everypage. Obviously slowing the page for slow networks. This amounted to about 20-30% of the size of meetings or discussion topics. Now: this is downloaded separately, and stored in browser session storage so it should only be downloaded once per user session. This should make a realistic 25% improvement for very slow networks.
+* Front Page Roles: used to list the roles you belong to. Now it lists all roles, and marks the ones you belong to.
+* Meeting clone will WARN you if you are creating a meeting in the past, or if you are creating a meeting so close to the meeting time that the email will be immediatley sent.
+* SendEmail uses the regular way to assign people to the mail (it had one of the old ones)
+* Tons of internal cleanup which you won't see, but more than 300 source files removed
+
+
+# September 2016
+
+* Action Items have a "status list" view more useful for presenting status of all deliverables
+* Creating a "Linked URL" now makes a history item and shows up on the recently changed list
+* server side work done for "doodle-like" capability, but still needs a user interface
+* Calendar integration (very preliminary - but try it)
+* meeting info it auto save
+* main meeting edit icons are now a drop down (like everything else)
+* Confusing way meeting description came up without closing meeting info is changed
+* Small inconsistenciec between the way comment appear on different modes eliminated
+* create actino item has new way to enter assignees, and you can enter multiple
+* due date defaults to 7 days (instead of now)
+* user "auto image" (the letter in a circle) now appears immediately instead of after visiting profile page
+* Clone meeting shows when an agenda item is a linked topic
+
+
+# August 2016
+
+* When you delete a document, and then upload a new version of that document, it will undo the delete
+* Generating mintes always create a new discussion topic .... never overwrites the old one, in case you had some changes you did not want to lose.
+* Admin pages updated to new UI
+* Generating minutes automatically adds a label for 'Minutes' and it creates the label if not already available in the workspace.
+
 # June 2016
 
 * Email is now done from a template to allow for more effective styling of the email.  
