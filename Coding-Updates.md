@@ -6,6 +6,11 @@
 * Email subjects can contain template variables.  This allows dates in the subject to be in the timezone of the person being addressed
 * Timezone ID (e.g. America/Los_Angeles) can be displayed to indicate timezone, instead of GMT-0700 format
 * Meetings have a timezone display that lists the time in each of the timezones.  Seven common timezones are included by default, but this is extended by the timezone selection of the individual members.
+* Meeting minutes are generated in the timezone of the owner of the meeting, (so meetings in Europe will show European time instead of California time) and times are formatted properly.
+* traffic-light indicators are called "R-Y-G" for Red-Yellow-Green and expanded all the tool tips to make this clear.
+* Some performance improvement, cache defeaters are reliably disabled in production environment, and meetings load data asynchronously.
+* instruction text everywhere is green now, because people felt the light blue looked too much disabled.  
+* Action item: There is a clear box around the status area to make it more inviting to click on.  Blue highlight appears on rows that are clickable.  New option menu to get you back to the list of activity.  Status list view is now the default view for list of action items.
 
 
 # April 2017
