@@ -1,3 +1,7 @@
+# September 2017
+
+* Meeting Timers!   When the meeting is in Run mode, entries appear on each agenda item to start a timer.  When running the timer shows elapsed time for that agenda item, as well as remaining time according to the original estimate.   It shows yellow if you have time, and red if you exceed the planned time.   You can start any agenda item any number of times ... the the continues to accumulate.  Only one agenda item accumulates at a time, so starting one stops whatever other timer was running.  There is a total for the meeting AND there is a stop button to stop whatever timer is running.   Starting and stopping timers is a command to the server, so the timers is in some sense actually started on the server, and everyone viewing will see the same times (when they refresh).  If the page that started the timer is closed suddenly, there is no effect on the timer.  All pages update the time every second, but this is just a display function.  The time accumulates whether a page is updating or not.
+
 # August 2017
 
 * Redesigned ALL pop up dialogs to have tabs at the top.  Many have only a single tab, and that is the title of the dialog box.  But dialogs that have two or three panels have a tab for each.  MUST more visually clear what is going on, and the light purple fits well with overall color theme.
