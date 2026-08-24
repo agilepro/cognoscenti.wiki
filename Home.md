@@ -16,9 +16,7 @@ The current release was built on Apr 03, 2016, you can download it (and older re
 * [cog_2015_10_08.zip](http://kswenson.workcast.org/cog/cog_2015_10_08.zip)
 * [cog_2015_09_14.zip](http://kswenson.workcast.org/cog/cog_2015_09_14.zip)
 
-This is compiled with JDK 1.6[^1] so it should work on a wide variety of platforms/versions.
-
-[^1]: This has been updated to JDK 21.
+This is compiled with JDK 21 so it should work on a wide variety of platforms/versions.
 
 # Sociocracy
 
