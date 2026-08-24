@@ -18,7 +18,7 @@ The current release was built on Apr 03, 2016, you can download it (and older re
 
 This is compiled with JDK 1.6[^1] so it should work on a wide variety of platforms/versions.
 
-[^1] This has been updated to JDK 21.
+[^1]: This has been updated to JDK 21.
 
 # Sociocracy
 
